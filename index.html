@@ -990,6 +990,15 @@
                 transition: none
             }
         }
+
+        /* Phones only: hide the hero circle and its hint.
+   Tablets, iPads and desktops (768px and wider) keep the memory ring. */
+@media (max-width: 767px) {
+  .ring,
+  .rhint {
+    display: none;
+  }
+}
     </style>
 </head>
 
